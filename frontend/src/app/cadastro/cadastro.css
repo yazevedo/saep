@@ -1,0 +1,33 @@
+.cadastro-container {
+  max-width: 350px;
+  margin: 40px auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.cadastro-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+.cadastro-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.cadastro-container input {
+  padding: 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.cadastro-container button {
+  background: #27ae60;
+  color: #fff;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.cadastro-container button:hover {
+  background: #219150;
+}
